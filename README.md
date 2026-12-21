@@ -14,22 +14,13 @@
 
 ---
 
-## About Me:
-
-Welcome to my corner of GitHub! I am a Physics and Astronomy student based in Toronto, passionate about **observational astronomy, astronomical data reduction, exoplanet transits, and science outreach**. 
-
-I work with real telescope data—turning raw FITS files into calibrated science images, light curves, and publicly accessible archival records—and I love building Python pipelines to automate the process.
-
-- **Currently working on:** Astronomical data curation, pipeline automation, and public night-sky outreach at the **Allan I. Carswell Astronomical Observatory** (York University).
-- **Interests:** Exoplanet characterization, high-resolution spectroscopy, positional astronomy, and making astrophysics accessible to everyone.
-
 ---
 
 ## Featured Projects
 
 Here is a selection of my observational, analytical, and software projects. Click the links to explore the code, data, and full write-ups!
 
-### 1. [TrES-3 b Transit]
+### 1. TrES-3 b Transit
 > *Exoplanet Transit Photometry & Python Pipeline*
 - **Description:** I captured an exoplanet transit with York University’s 1-metre telescope and wrote the Python processing pipeline used to turn the raw FITS frames into a light curve.
 - **Tech/Tools:** `Python` `FITS` `Photometry` `1-Metre Telescope`
@@ -37,7 +28,7 @@ Here is a selection of my observational, analytical, and software projects. Clic
 
 ---
 
-### 2. [CADC Project (Code + Readme)]
+### 2. CADC Project (Code + README)
 > *Observatory Data Archiving & Automation*
 - **Description:** This project automates the ingestion of observatory data and metadata into the Canadian Astronomy Data Centre (CADC), populating standardized CAOM database records for public release.
 - **Tech/Tools:** `Python` `CAOM` `CADC` `Metadata Curation` `Docker`
@@ -45,7 +36,7 @@ Here is a selection of my observational, analytical, and software projects. Clic
 
 ---
 
-### 3. [M34 (Star Cluster)]
+### 3. M34 (Star Cluster)
 > *Astronomical Data Reduction & Astrometry*
 - **Description:** Applied data reduction techniques to raw astronomical FITS files, converting noisy observational data into calibrated science images using bias and flat-field corrections. Performed aperture optimization through Curve of Growth analysis, achieving precise astrometric scaling (0.6204″/px).
 - **Tech/Tools:** `FITS` `Bias/Flat Calibration` `Aperture Photometry` `Astrometry`
@@ -53,7 +44,7 @@ Here is a selection of my observational, analytical, and software projects. Clic
 
 ---
 
-### 4. [NGC 7741 (Galaxy)](YOUR_NGC7741_LINK_HERE)
+### 4. NGC 7741 (Galaxy)
 > *Galaxy Observation & Reduction*
 - **Description:** I observed a galaxy using a 1-meter telescope, collecting raw observational data for analysis. Using IRAF (Image Reduction and Analysis Facility) and the terminal in Jupyter Colab.
 - **Tech/Tools:** `IRAF` `Jupyter Colab` `Linux Terminal` `1-Metre Telescope`
@@ -61,7 +52,7 @@ Here is a selection of my observational, analytical, and software projects. Clic
 
 ---
 
-### 5. [Blackbody Radiation](YOUR_BLACKBODY_LINK_HERE)
+### 5. Blackbody Radiation
 > *Thermal Radiation & Spectral Analysis*
 - **Description:** After meticulous graphical techniques, I successfully generated histograms (using M.S Excel) to show a clear correlation between lambda (λ) and spectral power density in relation to emitted radiation.
 - **Tech/Tools:** `Microsoft Excel` `Data Visualization` `Spectral Analysis`
