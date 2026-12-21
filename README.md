@@ -1,4 +1,4 @@
-## Hi there 👋
+# Hi there 👋 I'm Shriya!
 
 <!--
 **naikshriya700-ship-it/naikshriya700-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
