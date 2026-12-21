@@ -2,7 +2,7 @@
 
 # Hi there, I'm Shriya! 🔭✨
 
-**Physics & Astronomy Student | Observatory Lead Assistant | Passion Project Enthusiast  
+Physics & Astronomy Student | Observatory Lead Assistant | Passion Project Enthusiast  
 
 
 ---
