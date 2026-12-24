@@ -20,12 +20,11 @@ Physics & Astronomy Student | Observatory Lead Assistant | Passion Project Enthu
 
 Here is a selection of my observational, analytical, and software projects. Click the links to explore the code, data, and full write-ups!
 
-### 1. TrES-3 b Transit
-> *Mentorship App - ElleHacks*
+### 1. Mentorship App - ElleHacks
 - **Description:** My group and I designed a profile-driven filtering logic using React and Supabase to match 50+ mentor and mentee
 profiles based on academic interests, career goals, and experience levels all into one application called BridgePath
 - **Tech/Tools:** `Python` `FITS` `Photometry` `1-Metre Telescope`
-- **Link:** [View Project →](https://github.com/larak08/BridgePath.git)### 1. TrES-3 b Transit
+- **Link:** [View Project →](https://github.com/larak08/BridgePath.git)
 
 
 ### 2. TrES-3 b Transit
