@@ -47,7 +47,7 @@ profiles based on academic interests, career goals, and experience levels all in
 > *Astronomical Data Reduction & Astrometry*
 - **Description:** Applied data reduction techniques to raw astronomical FITS files, converting noisy observational data into calibrated science images using bias and flat-field corrections. Performed aperture optimization through Curve of Growth analysis, achieving precise astrometric scaling (0.6204″/px).
 - **Tech/Tools:** `FITS` `Bias/Flat Calibration` `Aperture Photometry` `Astrometry`
-- **Link:** [View Project →]((https://www.pdffiller.com/s/TwXRM7twsp))
+- **Link:** [View Project →]((https://www.pdffiller.com/s/TwXRM7twsp)
 
 ---
 
@@ -55,7 +55,7 @@ profiles based on academic interests, career goals, and experience levels all in
 > *Galaxy Observation & Reduction*
 - **Description:** I observed a galaxy using a 1-meter telescope, collecting raw observational data for analysis. Using IRAF (Image Reduction and Analysis Facility) and the terminal in Jupyter Colab.
 - **Tech/Tools:** `IRAF` `Jupyter Colab` `Linux` 
-- **Link:** [View Project →]((https://www.linkedin.com/in/shriya-n-5aa911228/details/projects/))
+- **Link:** [View Project →]((https://www.linkedin.com/in/shriya-n-5aa911228/details/projects/)
 
 ---
 
@@ -63,7 +63,7 @@ profiles based on academic interests, career goals, and experience levels all in
 > *Thermal Radiation & Spectral Analysis*
 - **Description:** After meticulous graphical techniques, I successfully generated histograms (using M.S Excel) to show a clear correlation between lambda (λ) and spectral power density in relation to emitted radiation.
 - **Tech/Tools:** `Microsoft Excel` `Data Visualization` `Spectral Analysis`
-- **Link:** [View Project →]((https://www.pdffiller.com/s/ZsHxSAC2p))
+- **Link:** [View Project →]((https://www.pdffiller.com/s/ZsHxSAC2p)
 
 ---
 
