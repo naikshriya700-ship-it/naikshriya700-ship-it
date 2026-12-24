@@ -23,14 +23,14 @@ Here is a selection of my observational, analytical, and software projects. Clic
 ### 1. Mentorship App - ElleHacks
 - **Description:** My group and I designed a profile-driven filtering logic using React and Supabase to match 50+ mentor and mentee
 profiles based on academic interests, career goals, and experience levels all into one application called BridgePath
-- **Tech/Tools:** `Python` `FITS` `Photometry` `1-Metre Telescope`
+- **Tech/Tools:** `React` `Supabase` `RLS` `Java`
 - **Link:** [View Project →](https://github.com/larak08/BridgePath.git)
 
 
 ### 2. TrES-3 b Transit
 > *Exoplanet Transit Photometry & Python Pipeline*
 - **Description:** I captured an exoplanet transit with York University’s 1-metre telescope and wrote the Python processing pipeline used to turn the raw FITS frames into a light curve.
-- **Tech/Tools:** `Python` `FITS` `Photometry` `1-Metre Telescope`
+- **Tech/Tools:** `Python` `FITS` `Git`
 - **Link:** [View Project →](https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:f516790f-cdb9-41ba-b34b-965c4aaeb451)
 
 ---
@@ -38,7 +38,7 @@ profiles based on academic interests, career goals, and experience levels all in
 ### 3. CADC Project (Code + README)
 > *Observatory Data Archiving & Automation*
 - **Description:** This project automates the ingestion of observatory data and metadata into the Canadian Astronomy Data Centre (CADC), populating standardized CAOM database records for public release.
-- **Tech/Tools:** `Python` `CAOM` `CADC` `Metadata Curation` `Docker`
+- **Tech/Tools:** `Python` `CAOM` `Sudo` `Docker`
 - **Link:** [View Project →](https://github.com/opencadc-metadata-curation/aico2caom2.git)
 
 ---
@@ -54,7 +54,7 @@ profiles based on academic interests, career goals, and experience levels all in
 ### 5. NGC 7741 (Galaxy)
 > *Galaxy Observation & Reduction*
 - **Description:** I observed a galaxy using a 1-meter telescope, collecting raw observational data for analysis. Using IRAF (Image Reduction and Analysis Facility) and the terminal in Jupyter Colab.
-- **Tech/Tools:** `IRAF` `Jupyter Colab` `Linux Terminal` `1-Metre Telescope`
+- **Tech/Tools:** `IRAF` `Jupyter Colab` `Linux` 
 - **Link:** [View Project →]((https://www.linkedin.com/in/shriya-n-5aa911228/details/projects/))
 
 ---
