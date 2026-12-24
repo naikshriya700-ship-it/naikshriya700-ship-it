@@ -52,7 +52,7 @@ Here is a selection of my observational, analytical, and software projects. Clic
 > *Galaxy Observation & Reduction*
 - **Description:** I observed a galaxy using a 1-meter telescope, collecting raw observational data for analysis. Using IRAF (Image Reduction and Analysis Facility) and the terminal in Jupyter Colab.
 - **Tech/Tools:** `IRAF` `Jupyter Colab` `Linux` 
-- **Link:** [View Project →]([https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:431ef978-a4e5-4122-83e7-d85dfb1cc1ed]
+- **Link:** [View Project →][https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:431ef978-a4e5-4122-83e7-d85dfb1cc1ed]
 
 ---
 
