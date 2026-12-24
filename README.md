@@ -68,5 +68,5 @@ profiles based on academic interests, career goals, and experience levels all in
 ---
 
 <div align="center">
-  # Clear skies! ✨
+  Clear skies! ✨
 </div>
